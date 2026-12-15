@@ -2,7 +2,7 @@
 
 A JavaScript project built for the freeCodeCamp JavaScript Certification. It uses a `BankAccount` class to record deposits and withdrawals, validate transaction amounts, and track the current balance.
 
-[View the JavaScript code](./bank-account.js)
+[View the JavaScript code](./script.js)
 
 ## Console Preview
 
