@@ -52,6 +52,3 @@ myAccount.withdraw(40);
 myAccount.deposit(75);
 myAccount.withdraw(30);
 myAccount.deposit(50);
-console.log(myAccount.checkBalance());
-console.log(myAccount.listAllDeposits());
-console.log(myAccount.listAllWithdrawals());
